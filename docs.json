@@ -39,7 +39,7 @@
 },
   "logo": {
     "light": "https://cdn.shopify.com/s/files/1/0941/5023/0317/files/livearf_logo.png",
-    "dark": "https://cdn.shopify.com/s/files/1/0941/5023/0317/files/livearf_logo.png"
+    "dark": "/images/livearf-logo-for-dark-bg.png"
   },
   "navbar": {
     "links": [
