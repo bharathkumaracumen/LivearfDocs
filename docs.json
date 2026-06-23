@@ -38,8 +38,8 @@
   }
 },
   "logo": {
-    "light": "https://cdn.shopify.com/s/files/1/0941/5023/0317/files/livearf_logo.png",
-    "dark": "/images/livearf-logo-for-dark-bg.png"
+    "light": "/images/livearf-logo-mintlify-light.png",
+    "dark": "/images/livearf-logo-mintlify-dark.png"
   },
   "navbar": {
     "links": [

@@ -1,0 +1,4 @@
+.nav-logo {
+  width: 50% !important; /* Adjust pixel height to scale your logo */
+  height: auto !important;   /* Keeps the original aspect ratio */
+}
